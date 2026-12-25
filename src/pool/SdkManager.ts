@@ -125,7 +125,7 @@ export class SdkManager {
   /**
    * Create a new SDK instance
    * @param vaultAccountId Vault account ID
-   * @returns New MovementFireblocksSDK instance
+   * @returns New StacksSDK instance
    */
   private createSdkInstance = async (
     vaultAccountId: string

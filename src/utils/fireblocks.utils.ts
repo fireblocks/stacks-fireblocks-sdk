@@ -133,7 +133,7 @@ export const createAssetWalletInVault = async (
     }
   } catch (error: any) {
     throw new Error(
-      `Failed to create asset wallet in vault: code: $ ${error.data.code}, Message: ${error.data.message || error}`,
+      `Failed to create asset wallet in vault: code: ${error.data.code}, Message: ${error.data.message || error}`,
     );
   }
 };

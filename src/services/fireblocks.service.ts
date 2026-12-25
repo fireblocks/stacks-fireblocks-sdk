@@ -1,7 +1,7 @@
 /**
  * Service class for interacting with the Fireblocks SDK.
  *
- * Provides methods to initialize the Fireblocks SDK , retrieve public keys and raw sign transactions
+ * Provides methods to initialize the Fireblocks SDK, retrieve public keys and raw sign transactions
  * by vault ID, and sign transactions using Fireblocks.
  *
  * Handles configuration via environment variables or explicit configuration objects.
